@@ -39,3 +39,10 @@ Teaching, IT support, SQA/manual testing, and Flutter/Dart opportunities in Sarg
 
 - Email: muhammad.sohail.abbas.kalyar@gmail.com
 - LinkedIn: https://www.linkedin.com/in/msohailabbaskalyar/
+## Projects
+
+- [Flutter & Dart Projects Showcase](https://github.com/DevSohail26/flutter-dart-projects-showcase) — planned Flutter/Dart project roadmap for schools, small businesses and students in Pakistan (in progress)
+- [Flutter & Dart Learning](https://github.com/DevSohail26/flutter-dart-learning) — learning notes and practice
+- [Post-Quantum Cryptography in TLS — Research Notes](https://github.com/DevSohail26/pqc-tls-research-notes) — MS IT research notes
+- [SQA Manual Testing Practice](https://github.com/DevSohail26/sqa-manual-testing-practice) — test cases and bug-report practice
+- [Computer Science Teaching Resources](https://github.com/DevSohail26/computer-science-teaching-resources) — lesson support materials
