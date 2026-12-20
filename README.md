@@ -47,3 +47,4 @@ Teaching, IT support, SQA/manual testing, and Flutter/Dart opportunities in Sarg
 - [SQA Manual Testing Practice](https://github.com/DevSohail26/sqa-manual-testing-practice) — test cases and bug-report practice
 - [Computer Science Teaching Resources](https://github.com/DevSohail26/computer-science-teaching-resources) — lesson support materials
 - [Computer Science Teacher Repository](https://github.com/DevSohail26/computer-science-teacher-repository) — 120 school ICT/CS policies and plans for Classes 6-12, curriculum maps, lesson templates, programming pathway and 45 open-access student books
+## Writing- Medium: https://medium.com/@msohailabbaskalyar
