@@ -1,4 +1,4 @@
-# M Sohail Abbas Kalyar
+# Muhammad Sohail Abbas
 
 Computer Science Teacher & Lab In-Charge | Flutter/Dart Developer | MS IT (Quantum-Safe Cybersecurity)
 
@@ -48,4 +48,4 @@ Teaching, IT support, SQA/manual testing, and Flutter/Dart opportunities in Sarg
 - [Computer Science Teaching Resources](https://github.com/DevSohail26/computer-science-teaching-resources) — lesson support materials
 - [Computer Science Teacher Repository](https://github.com/DevSohail26/computer-science-teacher-repository) — 120 school ICT/CS policies and plans for Classes 6-12, curriculum maps, lesson templates, programming pathway and 45 open-access student books
 ## Writing
-- Medium: https://medium.com/@msohailabbaskalyar
+- Medium: https://medium.com/@sohailabbaskalyar
